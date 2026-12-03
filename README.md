@@ -363,3 +363,8 @@ chore(int size) chore(stdlib): Finally int know its own size; stdlib updated
 ```
 feat(arrays) feat(constructors): Stack array types are finally created; Tuples and array constructors were crated
 ```
+# New commit in Carla.
+- Date: 2026-12-03 17:18:58
+```
+chore(errors) chore(stdlib) feat(pushfile/popfile): Comptime errors were improved; stdlib right now is using the new version of Norn; @pushfile and @popfile were added to better error messages
+```
