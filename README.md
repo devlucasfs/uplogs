@@ -373,3 +373,8 @@ chore(errors) chore(stdlib) feat(pushfile/popfile): Comptime errors were improve
 ```
 feat(archintsize) fix(runner): archintsize was added to Carla can to reach the size of the int type for the arch; Runner was renamed for runner_id
 ```
+# New commit in Carla.
+- Date: 2026-12-03 17:24:56
+```
+chore(stdlib): stdlib update
+```
