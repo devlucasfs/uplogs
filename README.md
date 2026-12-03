@@ -358,3 +358,8 @@ fix(build): fixed a typo
 ```
 chore(int size) chore(stdlib): Finally int know its own size; stdlib updated
 ```
+# New commit in Carla.
+- Date: 2026-12-03 09:36:33
+```
+feat(arrays) feat(constructors): Stack array types are finally created; Tuples and array constructors were crated
+```
