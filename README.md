@@ -368,3 +368,8 @@ feat(arrays) feat(constructors): Stack array types are finally created; Tuples a
 ```
 chore(errors) chore(stdlib) feat(pushfile/popfile): Comptime errors were improved; stdlib right now is using the new version of Norn; @pushfile and @popfile were added to better error messages
 ```
+# New commit in Morgana.
+- Date: 2026-12-03 17:23:47
+```
+feat(archintsize) fix(runner): archintsize was added to Carla can to reach the size of the int type for the arch; Runner was renamed for runner_id
+```
