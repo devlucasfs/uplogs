@@ -388,3 +388,8 @@ feat(args overload): now u can to have overload in carla
 ```
 delete(build): removed morgana output print
 ```
+# New commit in Carla.
+- Date: 2026-12-05 19:34:11
+```
+fix(comptime improvement): improving the compilation time of Carla removing cloned symbols table
+```
