@@ -398,3 +398,8 @@ fix(comptime improvement): improving the compilation time of Carla removing clon
 ```
 feat(llvm): now morgana also can to generate LLVM and not just Assembly anymore
 ```
+# New commit in Morgana.
+- Date: 2026-12-07 18:55:03
+```
+chore(llvm): fixing some things
+```
