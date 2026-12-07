@@ -403,3 +403,8 @@ feat(llvm): now morgana also can to generate LLVM and not just Assembly anymore
 ```
 chore(llvm): fixing some things
 ```
+# New commit in Carla.
+- Date: 2026-12-07 18:55:50
+```
+feat(llvm): LLVM support. (do not recommended, its incomplete yet).
+```
