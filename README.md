@@ -393,3 +393,8 @@ delete(build): removed morgana output print
 ```
 fix(comptime improvement): improving the compilation time of Carla removing cloned symbols table
 ```
+# New commit in Morgana.
+- Date: 2026-12-07 17:10:10
+```
+feat(llvm): now morgana also can to generate LLVM and not just Assembly anymore
+```
