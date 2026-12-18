@@ -418,3 +418,8 @@ removed llvm mentions in test folder.
 ```
 typo fixed
 ```
+# New commit in Carla.
+- Date: 2026-12-17 21:56:46
+```
+feat(switch/case) feat(repeat) feat(declaration blocks) feat(tupla return) feat(concepts): Switch case statements with let and where; Repeat as a looping before check; Now variables can have individuals blocks; Now u can to return tuples without return keyword; Concepts were introduced in Carla! 
+```
