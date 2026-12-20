@@ -438,3 +438,8 @@ optimizations
 ```
 fixing version
 ```
+# New commit in Carla.
+- Date: 2026-12-20 14:32:20
+```
+feat(floats) feat(wides) chore(norn): Floats were added with a pretty awesome algorithm; Wide integers were added too; Norn was almost entirely rewrite
+```
