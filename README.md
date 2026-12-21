@@ -443,3 +443,8 @@ fixing version
 ```
 feat(floats) feat(wides) chore(norn): Floats were added with a pretty awesome algorithm; Wide integers were added too; Norn was almost entirely rewrite
 ```
+# New commit in Morgana.
+- Date: 2026-12-21 15:15:29
+```
+feat(aarch64): aarch64 linux windows and android is supported rn; LLVM support was improved to be useful to MCUs
+```
