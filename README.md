@@ -448,3 +448,8 @@ feat(floats) feat(wides) chore(norn): Floats were added with a pretty awesome al
 ```
 feat(aarch64): aarch64 linux windows and android is supported rn; LLVM support was improved to be useful to MCUs
 ```
+# New commit in Carla.
+- Date: 2026-12-21 15:20:05
+```
+feat(26.4) The MCUs time: libc is now opt-in (--libc replaces --nolibc); no-libc entry, memory and syscalls in carla-std
+```
