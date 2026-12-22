@@ -465,3 +465,11 @@ feat(aarch64): macOS on Apple Silicon (aarch64-darwin), cross-compiled from Linu
 - tested only in an emulator so far, not on a Mac. The variadic arguments of an extern (printf)
   don't work yet: Apple passes them on the stack.
 ```
+# New commit in Carla.
+- Date: 2026-12-22 17:04:42
+```
+feat(darwin): macOS is a target (aarch64-darwin), with its entry, memory and syscalls in carla-std
+
+- `macos` is read as `darwin`, Morgana's name of it, in -t and when the target is this machine.
+- carla-env's program is now a demo: a Mandelbrot in ASCII, a uint256 and a float64.
+```
