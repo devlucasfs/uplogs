@@ -478,3 +478,8 @@ feat(darwin): macOS is a target (aarch64-darwin), with its entry, memory and sys
 ```
 chore(version): 26.4+patch-3
 ```
+# New commit in Morgana.
+- Date: 2026-12-22 17:41:57
+```
+fix(build): C++20 is asked for explicitly (clang and GCC 14 default to C++17)
+```
