@@ -453,3 +453,15 @@ feat(aarch64): aarch64 linux windows and android is supported rn; LLVM support w
 ```
 feat(26.4) The MCUs time: libc is now opt-in (--libc replaces --nolibc); no-libc entry, memory and syscalls in carla-std
 ```
+# New commit in Morgana.
+- Date: 2026-12-22 17:02:55
+```
+feat(aarch64): macOS on Apple Silicon (aarch64-darwin), cross-compiled from Linux
+
+- aarch64-darwin is aarch64-linux with what depends on the system replaced: Mach-O symbols and
+  relocations, and XNU's system calls (x16, svc #0x80; an error comes back as -errno).
+- on a Mac, clang links with Xcode's SDK; elsewhere ld64.lld does, with the SDK of MACOS_SDK or
+  SDKROOT, or a description of libSystem made by Morgana. The binary is signed ad hoc.
+- tested only in an emulator so far, not on a Mac. The variadic arguments of an extern (printf)
+  don't work yet: Apple passes them on the stack.
+```
