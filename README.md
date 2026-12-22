@@ -473,3 +473,8 @@ feat(darwin): macOS is a target (aarch64-darwin), with its entry, memory and sys
 - `macos` is read as `darwin`, Morgana's name of it, in -t and when the target is this machine.
 - carla-env's program is now a demo: a Mandelbrot in ASCII, a uint256 and a float64.
 ```
+# New commit in Carla.
+- Date: 2026-12-22 17:05:07
+```
+chore(version): 26.4+patch-3
+```
