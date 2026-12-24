@@ -490,3 +490,16 @@ fix(loops): a value of the body used by the step had two places with the same na
 
 turn_loops left a second alloc of it inside the loop, so the body wrote to one and the step read the other: x += n, with n from a syscall, never moved.
 ```
+# New commit in Carla.
+- Date: 2026-12-24 05:23:58
+```
+feat: read JSON, types as values, pretty prints and the language server
+
+- @json reads a text into a type; @setfield and @getfield find a member by its name at run time
+- builtins about types: kind, elemtype, fieldtype, fieldcount, hasfield, zero
+- %:# prints a value as Carla writes it
+- carla lsp: errors, completion, hover, definition, references, symbols and format for the editors
+- fix(switch): a literal in a case takes the type of the switch, such as a char
+- fix(nil): nil == nullptr is true
+- docs: the README is now an introduction to the language, the ecosystem and the compiler
+```
