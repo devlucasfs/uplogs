@@ -483,3 +483,10 @@ chore(version): 26.4+patch-3
 ```
 fix(build): C++20 is asked for explicitly (clang and GCC 14 default to C++17)
 ```
+# New commit in Morgana.
+- Date: 2026-12-24 05:23:51
+```
+fix(loops): a value of the body used by the step had two places with the same name
+
+turn_loops left a second alloc of it inside the loop, so the body wrote to one and the step read the other: x += n, with n from a syscall, never moved.
+```
