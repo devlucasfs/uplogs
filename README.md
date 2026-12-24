@@ -503,3 +503,8 @@ feat: read JSON, types as values, pretty prints and the language server
 - fix(nil): nil == nullptr is true
 - docs: the README is now an introduction to the language, the ecosystem and the compiler
 ```
+# New commit in Carla.
+- Date: 2026-12-24 05:24:12
+```
+chore(version): 26.4+patch-5
+```
