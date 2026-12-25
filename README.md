@@ -518,3 +518,8 @@ feat(26.5) The System Expansion: atomic operations with memory orders, volatile 
 ```
 feat(26.5) The System Expansion: generic functions, concepts for any value, atomic!, volatile!, panic! and nopanic!, a standard library with threads and a HAL, and a new README
 ```
+# New commit in Carla.
+- Date: 2026-12-25 13:01:00
+```
+feat(26.5+patch-1): one function for every type, extend Concept for Type, and concepts joined with +
+```
