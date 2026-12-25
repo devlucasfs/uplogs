@@ -508,3 +508,8 @@ feat: read JSON, types as values, pretty prints and the language server
 ```
 chore(version): 26.4+patch-5
 ```
+# New commit in Morgana.
+- Date: 2026-12-25 05:00:06
+```
+feat(26.5) The System Expansion: atomic operations with memory orders, volatile accesses and threads in every extensor
+```
