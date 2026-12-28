@@ -548,3 +548,8 @@ fix(names, printf) perf(benchmarks): variables can have the names of Morgana's i
 - perf(benchmarks): every program was written again without unsafe or intrinsics, in Rust, Go, Zig and Carla
 - docs: the table of the README was measured again, with the new Morgana. Time (Carla = 1): Go 1.52, Rust 1.04, Zig 0.95
 ```
+# New commit in Carla.
+- Date: 2026-12-28 13:57:54
+```
+chore(version): updating for patch-1
+```
