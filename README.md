@@ -538,3 +538,13 @@ perf(x86_64, avr, xtensa): loops as vectors on Linux and Windows, short recursio
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 ```
+# New commit in Carla.
+- Date: 2026-12-28 13:52:33
+```
+fix(names, printf) perf(benchmarks): variables can have the names of Morgana's instructions, and the 27 benchmarks in the best high-level code of each language
+
+- fix(names): a variable called store, call, ret, br... is only that in the program: in the generated code it has another name
+- fix(printf): two strings in the same printf stopped the ESP32: each argument has 8 bytes there too
+- perf(benchmarks): every program was written again without unsafe or intrinsics, in Rust, Go, Zig and Carla
+- docs: the table of the README was measured again, with the new Morgana. Time (Carla = 1): Go 1.52, Rust 1.04, Zig 0.95
+```
