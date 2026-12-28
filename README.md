@@ -523,3 +523,18 @@ feat(26.5) The System Expansion: generic functions, concepts for any value, atom
 ```
 feat(26.5+patch-1): one function for every type, extend Concept for Type, and concepts joined with +
 ```
+# New commit in Morgana.
+- Date: 2026-12-28 13:42:26
+```
+perf(x86_64, avr, xtensa): loops as vectors on Linux and Windows, short recursion copied into itself, and shifts and constants on the boards
+
+- x86_64-linux: loops as vectors, four turns of a loop at the same time (with / and % too), selects and the carry in the place of jumps
+- x86_64-windows: the same passes as Linux. rsi, rdi and xmm6..xmm15 are given back as they were
+- avr, xtensa: x / 8 and x % 8 are a shift and a mask, constants go in the instructions, and short recursion is unfolded
+- avr: x / 10 is a product. xtensa: a5..a7 have values too
+- fix: code after a return could stop the compiler with "unknown name" (Windows, AVR, Xtensa)
+- fix(avr): a function with *, / or % of 64 bits, or any f64, lost r10..r17 of the one that called it
+- tested only in emulators on Windows and on the boards, not on the real ones
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+```
