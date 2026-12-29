@@ -553,3 +553,12 @@ fix(names, printf) perf(benchmarks): variables can have the names of Morgana's i
 ```
 chore(version): updating for patch-1
 ```
+# New commit in Morgana.
+- Date: 2026-12-29 11:22:48
+```
+feat(asm): instructions of the processor inside of a function, and registers of the hardware that aren't confused with variables
+- asm: a new instruction, with operands in, out, inout and clobber, in x86_64, ARM64, AVR, Xtensa and LLVM
+- mem and io locations aren't registers of the processor for the passes: what they hold is never kept or removed
+- avr: the high byte of a 16-bit register is written first, and one bit is read with bst and bld
+- xtensa: memw before each volatile access
+```
