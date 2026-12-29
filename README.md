@@ -562,3 +562,14 @@ feat(asm): instructions of the processor inside of a function, and registers of 
 - avr: the high byte of a 16-bit register is written first, and one bit is read with bst and bld
 - xtensa: memw before each volatile access
 ```
+# New commit in Carla.
+- Date: 2026-12-29 11:23:11
+```
+feat(26.7): registers with typed bits and peripherals, carla regs, asm!, enum for any place, and a standard library that uses them
+- reg[N] { ... }: each bit has a name and a type, with ro, wo, w1c, values of reset, and .. for the ones that stay as they are
+- reg { ... }: a whole peripheral, with an address that can be known only when the program runs, and lists with step
+- extend works for reg[N], reg { } and enum
+- carla regs: writes the registers of a chip from its SVD or ATDF file
+- asm!: instructions of the processor, with in, out, inout and clobber
+- std: regex and json with SIMD, enums, and typed registers in the HAL of the Uno, the STM32 and the ESP32
+```
