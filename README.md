@@ -582,3 +582,16 @@ feat(esp32, upload): xtensa_lx6, Wi-Fi and buses of the ESP-IDF, and flash:: too
 - Sake: each tool of carla upload is a namespace, flash::<tool>, that a project can change or add
 
 ```
+# New commit in Carla.
+- Date: 2026-12-29 21:14:27
+```
+feat(26.8): linear algebra, Wi-Fi in the HAL, carla upload for any chip, @error, and a new README
+- @error("why"): in the place of the body of a function, who calls it doesn't compile and gets the text
+- constexpr: chip is also known out of the llvm target
+- upload: finds the board and an installed tool by itself, takes any chip, and --file writes a program linked somewhere else
+- lsp: rename, highlight of the uses, and colors by what each name is
+- lsp: where is only suggested in a concept or a case, and the errors are the ones of the board of target.eva
+- std: linalg, parallel_linalg and linalg_small, and the new HAL of the ESP32, S3 and C3
+- docs: a new README, with tutorials of the upload and of the registers from an SVD
+
+```
