@@ -606,3 +606,13 @@ feat(26.8+patch-1): wasm64-web, a WebAssembly backend that writes the module by 
 - the build gives index.html in one file, program.wasm and carla.js, that also runs in Node
 - libs: shared:name is libs/name.js, that gives the externs of the program
 ```
+# New commit in Carla.
+- Date: 2026-12-30 05:07:59
+```
+feat(26.8+patch-1): programs for the web with wasm64-web, @destruct of a pointer, and packages with more than one library
+- wasm64-web: carla build -t wasm64-web makes a page with the program, without LLVM and with nothing to install
+- std: memory, files, clock, mem, math, sys and panic in the web
+- @destruct(self): each name is the member itself and not a copy, so count += 1 changes the tuple
+- pkg: a package can have a part for the web and more than one library
+- tests: TARGET=wasm64-web runs the ones of the standard library in Node
+```
