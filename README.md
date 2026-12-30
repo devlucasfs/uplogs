@@ -573,3 +573,12 @@ feat(26.7): registers with typed bits and peripherals, carla regs, asm!, enum fo
 - asm!: instructions of the processor, with in, out, inout and clobber
 - std: regex and json with SIMD, enums, and typed registers in the HAL of the Uno, the STM32 and the ESP32
 ```
+# New commit in Morgana.
+- Date: 2026-12-29 21:13:52
+```
+feat(esp32, upload): xtensa_lx6, Wi-Fi and buses of the ESP-IDF, and flash:: tools in the Sake
+- xtensa_lx6 is the target of the ESP32, and xtensa_lx7 the one of the ESP32-S3. xtensa_lx7 with esp32 still works
+- idf: the project of the ESP-IDF is written in one place, with the ADC, I2C, SPI with DMA and Wi-Fi that the program uses
+- Sake: each tool of carla upload is a namespace, flash::<tool>, that a project can change or add
+
+```
