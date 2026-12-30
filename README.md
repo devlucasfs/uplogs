@@ -595,3 +595,14 @@ feat(26.8): linear algebra, Wi-Fi in the HAL, carla upload for any chip, @error,
 - docs: a new README, with tutorials of the upload and of the registers from an SVD
 
 ```
+# New commit in Morgana.
+- Date: 2026-12-30 05:07:28
+```
+feat(26.8+patch-1): wasm64-web, a WebAssembly backend that writes the module by itself, without LLVM, an assembler or a linker
+- memory64: int and ptr have 8 bytes, as in the other machines of 64 bits
+- scalars are locals of wasm, and only what has its address taken is in memory
+- blocks and loops are made from the dominators, with a br_table for a loop that starts in the middle
+- pointers to functions take any types, as in the other targets
+- the build gives index.html in one file, program.wasm and carla.js, that also runs in Node
+- libs: shared:name is libs/name.js, that gives the externs of the program
+```
