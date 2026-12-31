@@ -625,3 +625,14 @@ perf(26.8+patch-2): programs for the processor of this machine, vector loops wit
 - passes: a variable whose address only goes to a function that was copied here can be in a register, and x | 0, x + 0 and x << 0 are x
 - regalloc: small asm blocks only use scratch registers, and what would wait in rax is made in the register of its result
 ```
+# New commit in Carla.
+- Date: 2026-12-31 11:15:33
+```
+perf(26.8+patch-2): programs for the processor of this machine by default, and 40 benchmarks
+- build: "auto" uses all that this processor has, such as AVX2 and BMI2. A target written by its name, or --cpu baseline, runs in any x86_64
+- constexpr: avx2 and bmi2 are 1 when the program is only for processors that have them
+- std: AVX2 in mem, big pages in alloc, and the bits of the numbers in one instruction
+- morgana: vector loops with two groups at a time, and fewer copies between registers
+- benchmarks: 13 new programs in Carla, Go, Rust and Zig, and better algorithms in collatz, hashtable, insertion and knapsack
+- tests: vectors in memory, methods in place and loops in pairs
+```
