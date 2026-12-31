@@ -616,3 +616,12 @@ feat(26.8+patch-1): programs for the web with wasm64-web, @destruct of a pointer
 - pkg: a package can have a part for the web and more than one library
 - tests: TARGET=wasm64-web runs the ones of the standard library in Node
 ```
+# New commit in Morgana.
+- Date: 2026-12-31 11:15:11
+```
+perf(26.8+patch-2): programs for the processor of this machine, vector loops with two groups at a time, and fewer copies
+- cpu=native: uses all that the processor has, such as AVX2 and BMI2, and the program says so in an older one
+- vectors: a loop inside another one does two groups at the same time, and the copies between registers that are not needed go away
+- passes: a variable whose address only goes to a function that was copied here can be in a register, and x | 0, x + 0 and x << 0 are x
+- regalloc: small asm blocks only use scratch registers, and what would wait in rax is made in the register of its result
+```
