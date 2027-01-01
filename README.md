@@ -650,3 +650,9 @@ fix(26.8+patch-2): @import without conflicts and without repeated symbols
 - lsp: hover and definition when a file is imported in both ways
 - tests: imports, with many files
 ```
+# New commit in Carla.
+- Date: 2027-01-01 03:05:34
+```
+chore(26.8+patch-3): the version of the new @import
+- version: 26.8+patch-3. The @import without conflicts and without repeated symbols (9c7f538) is of this patch, and not of patch-2
+```
