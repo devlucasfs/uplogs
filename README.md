@@ -680,3 +680,8 @@ perf(26.8+patch-4): builds up to 7 times faster, and a cache of the code
 ```
 feat(27.0): wide numbers in C, float16 in any x86_64, and folders with a space - x86_64-linux: integers of 128 bits and more go to a function of C as the System V ABI says, and come back - x86_64: float16 by software when the processor of the program has no F16C - build: a path with a space, a quote or a dollar works in all the targets - libraries: a function that isn't exported is hidden, and the stack isn't executable
 ```
+# New commit in Carla.
+- Date: 2027-01-01 07:55:51
+```
+feat(27.0): The first stable release - Carla leaves the alpha, and is in stable-beta - language: every argument is checked by its exact type, and can be changed inside of the function. Arrays of pointers, arrays inside of tuples, and functions that give an array. let a, b := f(); methods with type parameters; half and float16 are the same type - defer: a block, and it also runs in a break and in a continue - panic: nopanic!(f(x)) gives the value, and says if there was a panic - functions: ::f and overloads before the declaration, fn f(1) as int, and a warning when one can end without a value - hardware: any value in the bits of a register, and the hal builds again for the ESP32 and the STM32 - constexpr: parentheses - run: carla run builds and runs, here, in the browser or in the board - plugins: new commands for carla, written in Carla, with the help made by itself - pkg: a library puts itself in target.eva - std: program_args(), with what comes after the name of the program - docs: a shorter README - tests: one program for each rule of the language, plugins and pkg
+```
