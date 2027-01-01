@@ -665,3 +665,13 @@ perf(26.8+patch-4): builds up to 7 times faster with the same code, and a cache 
 - passes: each function is optimized in a thread of its own, and the program is in the same order
 - lexer: long texts are read at once, and not one character at a time
 ```
+# New commit in Carla.
+- Date: 2027-01-01 04:49:36
+```
+perf(26.8+patch-4): builds up to 7 times faster, and a cache of the code
+- cache: the code of a build is kept in target/.cache, and a program that didn't change only has to be linked again. carla build --no-cache makes all of it again
+- types: the copy of a type is a counter, and not all of the types inside of it. It was most of the time of Carla in a big program
+- names: what the compiler names isn't random anymore, so the same program always gives the same binary
+- morgana: each function is optimized in a thread of its own, with faster tables of names. The optimizations are the same
+- docs: the cache
+```
