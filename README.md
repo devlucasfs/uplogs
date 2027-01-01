@@ -675,3 +675,8 @@ perf(26.8+patch-4): builds up to 7 times faster, and a cache of the code
 - morgana: each function is optimized in a thread of its own, with faster tables of names. The optimizations are the same
 - docs: the cache
 ```
+# New commit in Morgana.
+- Date: 2027-01-01 07:55:44
+```
+feat(27.0): wide numbers in C, float16 in any x86_64, and folders with a space - x86_64-linux: integers of 128 bits and more go to a function of C as the System V ABI says, and come back - x86_64: float16 by software when the processor of the program has no F16C - build: a path with a space, a quote or a dollar works in all the targets - libraries: a function that isn't exported is hidden, and the stack isn't executable
+```
