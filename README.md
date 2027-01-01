@@ -656,3 +656,12 @@ fix(26.8+patch-2): @import without conflicts and without repeated symbols
 chore(26.8+patch-3): the version of the new @import
 - version: 26.8+patch-3. The @import without conflicts and without repeated symbols (9c7f538) is of this patch, and not of patch-2
 ```
+# New commit in Morgana.
+- Date: 2027-01-01 04:49:12
+```
+perf(26.8+patch-4): builds up to 7 times faster with the same code, and a cache of the code that was already made
+- cache: the code of a program is kept in the folder of CARLA_CACHE, by what it depends on: the program, the target, the processor and this Morgana. To assemble and to link is always done
+- passes: new tables of names, that are made again only when the code changes. The passes and their order are the same
+- passes: each function is optimized in a thread of its own, and the program is in the same order
+- lexer: long texts are read at once, and not one character at a time
+```
