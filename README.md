@@ -636,3 +636,17 @@ perf(26.8+patch-2): programs for the processor of this machine by default, and 4
 - benchmarks: 13 new programs in Carla, Go, Rust and Zig, and better algorithms in collatz, hashtable, insertion and knapsack
 - tests: vectors in memory, methods in place and loops in pairs
 ```
+# New commit in Carla.
+- Date: 2027-01-01 01:31:22
+```
+fix(26.8+patch-2): @import without conflicts and without repeated symbols
+- import: each file is compiled once. With a name, straight, by a link or in a circle, the others only give more names to the same symbols
+- import: two files can have a function, a type or a concept with the same name. Each file sees its own first, and then the nearest one it imports
+- import: only the use of a name that can be two things is an error, and it says in which files they are
+- import: files that import each other straight now work
+- our const: two different values with the same name are no longer chosen in silence
+- extern: keeps the name of C inside of a module with a name, and can be repeated in many files with the same type
+- errors: a repeated method of extend or a repeated export says where the first one is
+- lsp: hover and definition when a file is imported in both ways
+- tests: imports, with many files
+```
